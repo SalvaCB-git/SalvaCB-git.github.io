@@ -382,6 +382,7 @@ var e=`<div class="saber" aria-hidden="true">
     <div class="ignite" aria-hidden="true"><i></i><b></b></div>
     <p class="end">That's the whole site. <a href="#opening">Back to the start.</a></p>
     <p><a class="exit" href="/">Back to the serious site</a></p>
+    <p class="counted">Visits are counted with <a href="https://www.goatcounter.com">GoatCounter</a>, which sets no cookies and does not store IP addresses.</p>
   </div>
 </article>
 
