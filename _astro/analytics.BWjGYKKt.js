@@ -1,0 +1,1 @@
+function e(e){e.target instanceof Element&&e.target.closest(`a[href$="/Salvador_Cascon_Bertomeu_CV.pdf"]`)&&window.goatcounter?.count?.({path:`download-cv`,title:`CV download`,event:!0})}document.addEventListener(`click`,e),document.addEventListener(`auxclick`,e);
